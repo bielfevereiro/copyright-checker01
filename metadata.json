@@ -1,0 +1,5 @@
+{
+  "name": "CopyShield AI - Music Copyright Validator",
+  "description": "A sophisticated AI-powered tool to analyze music URLs from YouTube, TikTok, and Instagram to determine copyright status and ownership details using Google Search grounding.",
+  "requestFramePermissions": []
+}
